@@ -14,7 +14,6 @@ title: Home
 </button>
 </div>
 </div>
-
 </section>
 <script>
 document.querySelectorAll('.video-card').forEach(function (card) {
