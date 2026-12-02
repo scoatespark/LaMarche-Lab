@@ -14,10 +14,10 @@ title: Home
 </button>
 </div>
 </div>
-<section class="home-pillars">
-<div class="home-pillar"><h3>Human tissue profiling</h3><p>High-dimensional analysis of tissues from cancer patients to see what the immune system is doing inside tumors.</p></div>
-<div class="home-pillar"><h3>Mechanistic mouse models</h3><p>Detailed studies in mouse models to test how specific immune pathways shape tumor growth and response.</p></div>
-<div class="home-pillar"><h3>New immunotherapies</h3><p>Translating what we learn, together with physicians, into new treatments for solid tumors.</p></div>
+%<section class="home-pillars">
+%<div class="home-pillar"><h3>Human tissue profiling</h3><p>High-dimensional analysis of tissues from cancer patients to see what the immune system is doing inside tumors.</p></div>
+%<div class="home-pillar"><h3>Mechanistic mouse models</h3><p>Detailed studies in mouse models to test how specific immune pathways shape tumor growth and response.</p></div>
+%<div class="home-pillar"><h3>New immunotherapies</h3><p>Translating what we learn, together with physicians, into new treatments for solid tumors.</p></div>
 </section>
 <script>
 document.querySelectorAll('.video-card').forEach(function (card) {
