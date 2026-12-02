@@ -14,7 +14,7 @@ title: Home
 </button>
 </div>
 </div>
-</section>
+
 <script>
 document.querySelectorAll('.video-card').forEach(function (card) {
   card.querySelector('.video-card__play').addEventListener('click', function () {
